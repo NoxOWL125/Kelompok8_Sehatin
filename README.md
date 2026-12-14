@@ -1,36 +1,193 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SEHATIN
 
-## Getting Started
+### Sistem Informasi Klinik dan Pendaftaran Janji Temu Dokter
 
-First, run the development server:
+\<p align="center">   \<strong>Kelompok 8 — Praktikum Pemrograman Web\</strong> \</p>
+
+\<p align="center">   Aplikasi berbasis web untuk mempermudah pasien dalam memperoleh informasi layanan klinik dan melakukan pendaftaran janji temu dokter. \</p>
+
+---
+
+## Tentang Project
+
+**Sehatin** adalah aplikasi Sistem Informasi Klinik dan Pendaftaran Janji Temu Dokter yang dikembangkan sebagai pemenuhan tugas kelompok mata kuliah **Praktikum Pemrograman Web**.
+
+Aplikasi ini dirancang untuk memberikan kemudahan kepada pasien dalam mengakses informasi klinik, melihat daftar dokter, melakukan pendaftaran janji temu, serta memantau jadwal dan riwayat kunjungan.
+
+Pengembangan aplikasi menggunakan teknologi web modern dengan antarmuka yang responsif, sederhana, dan mudah digunakan.
+
+## Identitas Kelompok
+
+| Keterangan     | Detail                                                    |
+| -------------- | --------------------------------------------------------- |
+| Nama Kelompok  | Kelompok 8                                                |
+| Mata Kuliah    | Praktikum Pemrograman Web                                 |
+| Nama Project   | Sehatin                                                   |
+| Judul Tugas    | Sistem Informasi Klinik dan Pendaftaran Janji Temu Dokter |
+| Jumlah Anggota | 3 Orang                                                   |
+
+### Anggota Kelompok
+
+| No. | Nama           | NIM           |
+| --- | -------------- | ------------- |
+| 1   | Rindam         | NIM Anggota 1 |
+| 2   | Nashrull       | NIM Anggota 2 |
+| 3   | Dera           | NIM Anggota 3 |
+
+## Teknologi
+
+| Teknologi    | Deskripsi                          |
+| ------------ | ---------------------------------- |
+| Next.js      | Framework utama aplikasi           |
+| React        | Library antarmuka pengguna         |
+| TypeScript   | Pengembangan kode yang terstruktur |
+| Tailwind CSS | Styling antarmuka                  |
+| Lucide React | Ikon aplikasi                      |
+| shadcn/ui    | Komponen antarmuka pengguna        |
+
+## Fitur Aplikasi
+
+### Patient Portal
+
+- **Dashboard Pasien** — Menampilkan ringkasan informasi dan janji temu.
+- **Daftar Dokter** — Menampilkan informasi dokter dan pencarian berdasarkan nama, spesialisasi, serta poliklinik.
+- **Pendaftaran Janji Temu** — Memilih poliklinik, dokter, tanggal, jadwal, dan mengisi keluhan.
+- **Janji Temu Saya** — Melihat daftar dan detail pendaftaran janji temu.
+- **Riwayat Kunjungan** — Menampilkan informasi riwayat pemeriksaan pasien.
+- **Profil Pasien** — Melihat dan mengubah informasi profil.
+
+### Autentikasi
+
+- Halaman login pasien.
+- Halaman registrasi pasien.
+
+### Landing Page
+
+- Pengenalan aplikasi Sehatin.
+- Informasi layanan dan poliklinik.
+- Informasi dokter pilihan.
+- Navigasi menuju halaman aplikasi.
+
+## Struktur Direktori
+
+```text
+Kelompok8_Sehatin/
+├── app/
+│   ├── login/
+│   ├── register/
+│   ├── pasien/
+│   │   ├── beranda/
+│   │   ├── dokter/
+│   │   ├── poli/
+│   │   ├── janji-temu/
+│   │   ├── janji-temu-saya/
+│   │   ├── riwayat/
+│   │   └── profil/
+│   ├── admin/
+│   ├── api/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+├── components/
+│   ├── shared/
+│   ├── patient/
+│   └── admin/
+├── lib/
+├── types/
+├── prisma/
+├── public/
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Instalasi
+
+### Persyaratan
+
+Pastikan perangkat telah memiliki:
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/USERNAME_GITHUB/Kelompok8_Sehatin.git
+```
+
+### 2. Masuk ke Direktori Project
+
+```bash
+cd Kelompok8_Sehatin
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Jalankan Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 5. Akses Aplikasi
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Buka browser dan kunjungi:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+http://localhost:3000
+```
 
-## Learn More
+## Status Pengembangan
 
-To learn more about Next.js, take a look at the following resources:
+| Modul                  | Status             |
+| ---------------------- | ------------------ |
+| Landing Page           | Selesai            |
+| Patient Dashboard      | Selesai            |
+| Daftar Dokter          | Selesai            |
+| Pendaftaran Janji Temu | UI selesai         |
+| Janji Temu Saya        | UI selesai         |
+| Riwayat Kunjungan      | UI selesai         |
+| Profil Pasien          | UI selesai         |
+| Login dan Register     | UI selesai         |
+| Admin Portal           | Belum dikembangkan |
+| Integrasi Database     | Belum dikembangkan |
+| Integrasi Autentikasi  | Belum dikembangkan |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Catatan:** Status selesai pada modul pasien mengacu pada implementasi antarmuka dan interaksi sisi frontend. Data yang digunakan masih berupa data simulasi, belum terhubung ke database permanen.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tujuan Pengembangan
 
-## Deploy on Vercel
+1. Menerapkan konsep pengembangan aplikasi web menggunakan Next.js dan teknologi pendukung.
+2. Membuat sistem informasi klinik yang mudah digunakan.
+3. Mempermudah pasien dalam memperoleh informasi dokter dan layanan klinik.
+4. Menyediakan antarmuka pendaftaran janji temu dokter secara digital.
+5. Mengembangkan aplikasi web berdasarkan kebutuhan pengguna.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Repository
+
+**Repository Name:** `Kelompok8_Sehatin`
+
+**Project Name:** `Sehatin`
+
+**Course:** Praktikum Pemrograman Web
+
+**Group:** Kelompok 8
+
+---
+
+\<p align="center">
+&#x20; \<strong>SEHATIN\</strong>\<br/>
+&#x20; Your Health, Our Priority.
+\</p>
+
+\<p align="center">
+&#x20; Developed by Kelompok 8
+\</p>
