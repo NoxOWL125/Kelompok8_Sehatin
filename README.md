@@ -2,9 +2,9 @@
 
 ### Sistem Informasi Klinik dan Pendaftaran Janji Temu Dokter
 
-\<p align="center">   \<strong>Kelompok 8 — Praktikum Pemrograman Web\</strong> \</p>
+<p align="center">   <strong>Kelompok 8 — Praktikum Pemrograman Web</strong> </p>
 
-\<p align="center">   Aplikasi berbasis web untuk mempermudah pasien dalam memperoleh informasi layanan klinik dan melakukan pendaftaran janji temu dokter. \</p>
+<p align="center">   Aplikasi berbasis web untuk mempermudah pasien dalam memperoleh informasi layanan klinik dan melakukan pendaftaran janji temu dokter. </p>
 
 ---
 
