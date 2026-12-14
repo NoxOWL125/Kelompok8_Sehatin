@@ -183,11 +183,11 @@ http://localhost:3000
 
 ---
 
-\<p align="center">
-&#x20; \<strong>SEHATIN\</strong>\<br/>
+<p align="center">
+&#x20; <strong>SEHATIN</strong><br/>
 &#x20; Your Health, Our Priority.
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; Developed by Kelompok 8
-\</p>
+</p>
