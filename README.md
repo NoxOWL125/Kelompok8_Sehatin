@@ -28,11 +28,11 @@ Pengembangan aplikasi menggunakan teknologi web modern dengan antarmuka yang res
 
 ### Anggota Kelompok
 
-| No. | Nama           | NIM           |
-| --- | -------------- | ------------- |
-| 1   | Rindam         | NIM Anggota 1 |
-| 2   | Nashrull       | NIM Anggota 2 |
-| 3   | Dera           | NIM Anggota 3 |
+| No. | Nama                | NIM           |
+| --- | --------------      | ------------- |
+| 1   | Rindam Susilo       | 2406052       |
+| 2   | M Nashrull MF       | 2206058       |
+| 3   | Chipta dhera Aditya | 2406042       |
 
 ## Teknologi
 
